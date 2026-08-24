@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Promoção Madeira e Cia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Promoção de Aniversário</h1>
+        <p>Madeira e Cia Ltda.</p>
+
+        <form action="processa.php" method="POST">
+
+            <label>Nome do cliente:</label>
+            <input type="text" name="nome" required>
+
+            <label>Valor da compra:</label>
+            <input type="number" name="valorCompra" step="0.01" required>
+
+            <label>Forma de pagamento:</label>
+            <select name="formaPagamento" required>
+                <option value="">Selecione</option>
+                <option value="deposito">Depósito</option>
+                <option value="boleto">Boleto</option>
+                <option value="cartaoCredito">Cartão de crédito</option>
+            </select>
+
+            <button type="submit">Calcular desconto</button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>
